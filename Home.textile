@@ -6,7 +6,7 @@ Building the container images:
 
 To build DB2 container import the DB2 images from the location "https://drive.google.com/drive/u/0/folders/0B531weScYzNNYlZHZmZVR2RDcG8"  and run below steps
 1. Download the images to the local directory
-2. Import from a local file:
+1. Import from a local file:
  $ cat appdynamics_db2.tar.gz | docker import - appdynamics_db2:new
 
 Running a Container:
