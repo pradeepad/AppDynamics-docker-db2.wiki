@@ -14,7 +14,7 @@ Running a Container:
 Run the below command to start the container
 docker run -it -p 50000:50000 -e DB2INST1_PASSWORD=Dreams707 -e LICENSE=accept appdynamics/db2:latest bash
 
-Performing CLI CRUD operations :
+Perform CRUD operations through CLI :
 1. Switch to the default db2 instance user db2inst1 to start DB2 instance: Run su - db2inst1
 2. Then Run db2start
 3. Create a sample database using db2 create db <dbname> command, which may take several minutes.
